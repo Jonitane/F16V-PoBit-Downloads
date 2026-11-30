@@ -4,9 +4,9 @@ Full installation packages for the F16V-PoBit DCS World F-16C mod.
 
 ## Download
 
-**[Download F16V-PoBit 2.94 — Complete Package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v2.94/POBIT_F16V-V2.94.zip)**
+**[Download F16V-PoBit 2.95 — Complete Package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v2.95/POBIT_F16V-V2.95.zip)**
 
-[Release page](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/tag/v2.94) · [All releases](https://github.com/Jonitane/F16V-PoBit-Downloads/releases)
+[Release page](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/tag/v2.95) · [All releases](https://github.com/Jonitane/F16V-PoBit-Downloads/releases)
 
 ## Installation
 
@@ -20,4 +20,4 @@ https://discord.gg/vjwfFEd3Ps
 
 ## Checksum
 
-Verify the current ZIP using its [SHA-256 checksum](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v2.94/SHA256SUMS-2.94.txt).
+Verify the current ZIP using its [SHA-256 checksum](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v2.95/SHA256SUMS-2.95.txt).
