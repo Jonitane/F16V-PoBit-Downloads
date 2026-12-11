@@ -11,3 +11,5 @@ Fully extract the archive to a writable folder and run `F16V-PoBit.exe` inside `
 [Complete component archives and installer V1.0](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.1)
 
 Only the public installer V1.0 from this release supports the new component update channel. Previous update channels and update downloads have been retired; future updates start from V3.1 and installer V1.0.
+
+[Read the complete V3.1 release notes](CHANGELOG.md).
