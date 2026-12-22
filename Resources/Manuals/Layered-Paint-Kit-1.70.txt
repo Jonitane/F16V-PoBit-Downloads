@@ -1,0 +1,134 @@
+POBIT F-16V    /    LAYERED PAINT KIT
+AUX • Dorsal spine • Conformal fuel tanks
+Texture layout    F16V Resources 1.70    /    22 December 2026
+
+Extract the entire kit. Open START HERE.html in a current desktop browser for
+the illustrated UV guide and offline DDS exporter. The PSD files also work
+independently. Keep a clean copy before you paint.
+
+01    CHOOSE THE PARTS
+
+The PSD and the DDS share a filename stem. Left and right follow the pilot's
+view facing forward. AUX 1 has both ECM fairings. AUX 2 has the right fairing.
+AUX 3 is the bare housing.
+
+Without a dorsal spine
+    AUX 1       PK_AUX_D
+    AUX 2       PK_AUX_D (right) + PK_AUX_Bare_D (left)
+    AUX 3       PK_AUX_Bare_D
+
+With a dorsal spine
+    Main body   PK_Spine_D
+    AUX 1       PK_Spine_AUX_D
+    AUX 2       PK_Spine_AUX_D (right) + PK_Spine_AUX_Bare_D (left)
+
+Both conformal fuel tanks use PK_CFT_D.
+
+To cover every option, paint all six templates. The AUX body coordinates
+match across variants. Duplicate just your artwork at its original coordinates
+into the other PAINT HERE folders. Keep each document's own mask and details.
+An AUX 2 wrap needs both halves. Check the centreline on top of the housing.
+
+02    PAINT
+
+Open PSD\<stem>.psd in an editor that preserves layer groups and masks.
+Keep 8-bit RGB, sRGB values, canvas size and orientation. Save a layered copy.
+
+04    UV GUIDES     Switch on for placement. Turn the whole folder off to export.
+                    Cyan shows UV boundaries. Amber marks the distant mesh.
+                    Orange arrows point forward. Enable Mesh edges for triangles.
+                    Match seams and wrap graphics shows paired join marks.
+                    UV\<stem>\ also has full-size PNGs for other editors. 
+03    Surface detail
+                    Leave this above your artwork. Adjust weathering, panel lines
+                    and rivets independently. Spine and CFT markings have their
+                    own layer. Normal and RoughMet still supply physical relief
+                    and reflections when you hide colour details.
+02    PAINT HERE    Select YOUR ARTWORK and paint, paste or add layers here.
+                    Fill Base colour for an overall repaint. The folder mask
+                    keeps hardware clear and extends colour beyond cut edges.
+                    Paint through the cyan edge into the bleed. Leave the mask
+                    in place. If your editor loses group masks, reapply Paint
+                    mask.png to this folder with white revealing your artwork.
+01    Fixed parts   Keep visible. This protects unpainted fittings and unused
+                    areas. DCS Alpha is a separate data channel. Leave it alone.
+
+AUX    4096 x 2048
+The upper-left wrap runs left side / top / right side, nose up. The AUX 2 split is near x = 1086. The two lower
+fairings point left. Right ECM is first, left ECM second. On Bare maps, use
+only the exposed mask, even if the background shows spare parts. The small
+shells at bottom right are distant views. Carry broad colours across those
+areas too. Distant ECM sides share pixels. Avoid lettering on those copies.
+The parachute, lens, pack and dark end caps keep their factory finish.
+
+SPINE    4096 x 4096
+The upper wrap covers the forward section. The second wrap covers the aft
+section. Both point left, with aircraft right above the centreline. Continue
+a stripe from the right edge of the first wrap to the left edge of the second.
+Duplicate your artwork, then move it 3662 px left and 1704 px down at 100%
+scale. Align the S1 to S8 pairs. The small islands at
+the bottom hold hardware. Some lower-detail meshes reuse the main paint.
+
+CFT    2048 x 2048
+The four strips point up. From left to right they show left outer side,
+left upper skin, right upper skin and right outer side. Match graphics along
+each side-to-top edge. Match L1 to L1, R1 to R1 and so on. For precise work,
+Seam coordinates.csv lists matching pixel positions from the top-left corner.
+Vents and stencils differ between tanks. Keep the top
+and bottom rows clear of small marks. One left upper tip reaches 0.245 pixel
+past the lower edge. Its bleed continues at the top near x = 646. Keep the
+tip colours consistent. The CFT colour details were separated with the help
+of the original normal map. Some staining can remain close to fasteners.
+
+03    EXPORT ONE DDS PER EDITED DOCUMENT
+
+Hide UV GUIDES. Save the PSD with Maximize Compatibility enabled, or export
+a full-size, opaque, 8-bit RGB PNG without the material alpha. Use the same
+filename stem. Select the part in START HERE.html and choose the saved file.
+Check the preview for stray guides, then download the DDS. The exporter uses
+the saved RGB composite and restores the original alpha at every mip level.
+It works locally. It does not install files. Delete any browser-added suffix
+such as " (1)" from the downloaded filename.
+
+Manual DDS alternative
+Use the original dimensions and full mip chain. Preserve the separate DCS
+Alpha channel or import the matching Alpha\<stem>.png into the alpha channel.
+Keep RGB straight. Use BC7_UNORM for ordinary AUX and CFT to match the source.
+Use R8G8B8A8_UNORM for the spine and its AUX maps. The offline tool writes
+uncompressed R8G8B8A8_UNORM for all six maps, so some exports are larger than
+the starter files. AUX and spine use 13 mip levels. CFT uses 12.
+Leave Normal and RoughMet inherited from the mod.
+
+04    PLACE THE FILES
+
+New livery
+Copy the whole Livery\POBIT Custom folder into
+    %USERPROFILE%\Saved Games\DCS\Liveries\F-16C_50\
+or the matching folder in your active DCS profile. The result should be
+    ...\F-16C_50\POBIT Custom\description.lua
+    ...\F-16C_50\POBIT Custom\PK_AUX_D.dds
+    ...\F-16C_50\POBIT Custom\PK_AUX_Bare_D.dds
+    ...\F-16C_50\POBIT Custom\PK_Spine_D.dds
+    ...\F-16C_50\POBIT Custom\PK_Spine_AUX_D.dds
+    ...\F-16C_50\POBIT Custom\PK_Spine_AUX_Bare_D.dds
+    ...\F-16C_50\POBIT Custom\PK_CFT_D.dds
+Replace only the matching DDS files in your copy. The starter uses factory
+colours for every untouched part. Change the folder name and the name field
+in description.lua to give your livery a unique name.
+
+Existing F-16C_50 livery
+Back up your livery. Copy only your edited DDS files beside description.lua.
+Open the supplied description.lua and copy the rows for these filenames into
+the existing livery = { ... } table. Include both rows for each ordinary AUX
+map. Replace an existing colour row for the same material. Keep your name,
+country list, aircraft textures and other material rows. Channel 0 is diffuse.
+The final false tells DCS to use a local texture. Omit .dds in the Lua rows.
+Keep the mod repository, game archives and source PSD files separate.
+
+05    CHECK IN DCS
+
+Select your livery and the corresponding installed equipment. Inspect both
+sides, the far view and the spine join. If a part stays grey, check the AUX
+variant, material name and local filename first. This kit follows Resources
+1.70. Older four-strip AUX layouts and earlier spine atlases differ. The
+illustrations are Blender colour previews. In-game appearance is unverified.

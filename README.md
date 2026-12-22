@@ -4,6 +4,8 @@
 
 [Download the complete V3.2 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.2/POBIT_F16V-V3.2.zip) · [Installer 1.0.1](https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/POBIT_F16V-Installer-1.0.1.zip) · [Release notes](CHANGELOG.md)
 
+[**Manuals and paint kits**](Resources/) · [Layered Paint Kit 1.70](Resources/Paint-Kits/) · [Painting guide](Resources/Manuals/Layered-Paint-Kit-1.70.txt)
+
 ## New installation
 
 Close DCS World. Extract the complete package to a writable folder, open the extracted F16V-PoBit folder and run F16V-PoBit.exe. Select your DCS World folder, choose your components and click **Install**. The included User Guide.html covers installation and setup.
