@@ -1,22 +1,20 @@
 # F16V-PoBit Downloads
 
-**V3.2 Release** includes installer 1.0.1, all 32 components and the user guide.
+**V3.5 Release** includes installer 1.0.5, Core 3.5.2 and all 38 components, including the optional two-seat F-16D.
 
-[Download the complete V3.2 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.2/POBIT_F16V-V3.2.zip) · [Installer 1.0.1](https://github.com/Jonitane/F16V-Pobit/releases/download/v3.2/POBIT_F16V-Installer-1.0.1.zip) · [Release notes](CHANGELOG.md)
+[Download the complete V3.5 package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5.zip) · [English / 中文 user guide](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html) · [Release notes](CHANGELOG.md)
+
+Download the HTML guide separately and open it in a browser. It opens in English. Select **中文** to switch to Chinese.
+
+## Install V3.5
+
+1. Close DCS World. Keep your previous installer folder, records and backups.
+2. Extract the entire ZIP to a new writable folder outside the game directory.
+3. Open the extracted F16V-PoBit folder and run `F16V-PoBit.exe`.
+4. Select your DCS World folder, review the components and click **Install**.
+
+V3.5 is available as a full download. The installer remembers your choice of **Release** or **Test** for future updates.
 
 [**Manuals and paint kits**](Resources/) · [Layered Paint Kit 1.70](Resources/Paint-Kits/) · [Painting guide](Resources/Manuals/Layered-Paint-Kit-1.70.txt)
 
-## New installation
-
-Close DCS World. Extract the complete package to a writable folder, open the extracted F16V-PoBit folder and run F16V-PoBit.exe. Select your DCS World folder, choose your components and click **Install**. The included User Guide.html covers installation and setup.
-
-## Updating from V3.1
-
-1. Close DCS World and open your existing installer. Keep its folder, records and backups.
-2. Check for updates if automatic checks are disabled. Allow the installer to update to 1.0.1 and restart.
-3. Confirm the DCS World folder, review the component list and click **Download and install**. Update Core, DataLink, Shared Resources and enabled components together.
-4. Check that the installer shows **V3.2 Release**. If an update was interrupted, keep the existing files and use **Recover** when prompted.
-
-Allow space for downloads, staged files and backups. The installer archive by itself does not include the mod components.
-
-[Component updates](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.2)
+[Previous V3.2 release](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/tag/v3.2)

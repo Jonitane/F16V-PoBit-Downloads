@@ -1,3 +1,23 @@
+# F16V-PoBit V3.5 Release Notes
+
+[Complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5.zip) · [User guide in English and Chinese](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html)
+
+**Updates**
+
+- **Two-seat F-16D** The complete package now includes the optional F-16D with front and rear cockpit controls. Options include the rear HUD TV, dorsal spine, reinforcement plates and pilot motion.
+- **Cockpit and exterior** Updated HD cockpit, CPD, ATD, WarHud, Scorpion helmet and shared model textures. Choose an aircraft preset and configure equipment and national flags in the installer.
+- **Installer** Version 1.0.5 remembers your Release or Test channel selection. It checks for an installer update before listing component updates.
+- **User guide** Download the bilingual guide separately. Chapter 05 covers front and rear seat control limits, the control indicator shortcut and C/CF multiplayer modes.
+
+**Fixes**
+
+- **Multiplayer equipment** Standard and dynamic spawns now use local aircraft options for equipment the mission leaves unspecified. Joining a rear seat keeps the existing aircraft configuration.
+- **New F-16D slots** Fixed an issue that could reset the engine, rear helmet, radar warning receiver and HUD TV when creating an F-16D in multiplayer.
+
+This download includes 38 components and Core 3.5.2. Close DCS, extract the entire ZIP to a new folder outside the game directory and run `F16V-PoBit.exe`. Keep your previous installer folder, records and backups. Open the separate HTML guide in a browser.
+
+---
+
 # F16V-PoBit V3.2 Release Notes
 
 **Updates:**
