@@ -1,3 +1,28 @@
+# F16V-PoBit V3.5.1 Release Notes
+
+[Download V3.5.1](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5.1/POBIT_F16V-V3.5.1.zip) · [V3.5 user guide in English and Chinese](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html)
+
+**Updates**
+
+- **Installer 1.0.12** The installer checks for its own update first and restarts before checking components. It now uses the Release channel only. Export all saved presets for an aircraft in one JSON file, preview conflicts and missing equipment, and import without replacing existing defaults.
+- **CPD FULL** Select FULL from the format menu to see tank quantities, fuel flow and transfer status. Use the page controls to set external tank priority and manage CFT transfer.
+- **F-16D** Updated the rear canopy, seat-specific cockpit controls and crew displays. Rear-seat mask and night vision movements are synchronized. A player in the rear seat takes control of pilot movements.
+- **Aircraft configuration** Updated internal fuel capacity for the F-16D, including the aircraft without a rear crew member. The single-seat aircraft retains its existing capacity.
+
+**Fixes**
+
+- **Cockpit equipment** Corrected missing single-seat instruments with some equipment combinations. Fixed flag selection and improved feedback when a preset requires unavailable equipment.
+- **Multiplayer** Improved equipment selection for fixed slots and dynamic spawns. Updated rear-seat joining and cockpit refresh after changing seats.
+- **Displays** Corrected fuel indications and button response on FULL. Fixed the black kneeboard after entering the F-16D or changing seats.
+
+**Installation**
+
+For a fresh installation, close DCS World and extract the entire ZIP to a new writable folder outside DCS World. Open `F16V-PoBit.exe` and choose the components to install. The complete package includes installer 1.0.12 and all 38 components. Keep previous folders, records and backups.
+
+V3.5 users can [update in place](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.5.1) through the Release channel. If the installer already shows **V3.5.1 Release**, you have this version. The guide remains a separate download.
+
+---
+
 # F16V-PoBit V3.5 Release Notes
 
 [Complete package](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5.zip) · [User guide in English and Chinese](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html)
