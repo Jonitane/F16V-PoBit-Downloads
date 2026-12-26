@@ -1,8 +1,8 @@
 # F16V-PoBit Downloads
 
-**V3.5.1 Release** includes installer 1.0.13 and all 38 components, including the optional two-seat F-16D.
+**V3.5.3 Release** includes installer 1.0.17 and all 38 components, including the optional two-seat F-16D.
 
-[**Download V3.5.1**](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5.1/POBIT_F16V-V3.5.1.zip) · [Release notes](CHANGELOG.md)
+[**Download V3.5.3**](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5.3/POBIT_F16V-V3.5.3.zip) · [Release notes](CHANGELOG.md)
 
 ## Installation
 
@@ -11,7 +11,7 @@
 3. Open the extracted F16V-PoBit folder and run `F16V-PoBit.exe`.
 4. Select your DCS World folder, review the components and choose **Install**.
 
-If you already have V3.5, select **Release** in installer 1.0.5 and check for updates. Let installer 1.0.13 restart, then update the components. If you already have **V3.5.1 Release**, check for updates to get installer 1.0.13. You can keep your existing components.
+Already using V3.5, V3.5.1 or V3.5.2? Open your current installer and select **Release** if prompted. Check for updates and let installer 1.0.17 restart. Check again to install the [component updates](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.5.3).
 
 ## Resources
 
