@@ -10,8 +10,8 @@ Open the downloaded HTML file in a browser. The guide opens in English. Select *
 
 ## Creating a livery
 
-[Read the Layered Paint Kit 1.70 guide](Layered-Paint-Kit-1.70.txt) for part selection, layer controls, seam alignment, DDS settings and the exact files to replace in Saved Games.
+[Layered Paint Kit 1.91](../Paint-Kits/) · [English guide](Layered-Paint-Kit-1.91.txt) · [中文说明](Layered-Paint-Kit-1.91-ZH.txt)
 
-For the interactive guide and offline DDS exporter, [download the paint kit](../Paint-Kits/), extract it and open **START HERE.html**.
+Extract the entire ZIP and open **START HERE.html**. Choose a part, adjust roughness or import your own maps, then export the DDS. The guides cover channel editing, seam alignment and adding the correct rows to an existing livery.
 
 [All manuals and paint kits](../)

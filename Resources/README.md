@@ -4,14 +4,14 @@
 | --- | --- |
 | [V3.5 user guide](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5/POBIT_F16V-V3.5-User-Guide.html) | Standalone HTML guide in English and Chinese |
 | [Manuals](Manuals/) | Installation help and step-by-step livery instructions |
-| [Paint kits](Paint-Kits/) | Layered templates, UV guides, a colour preview and an offline DDS exporter |
+| [Paint kits](Paint-Kits/) | Layered templates, UV guides, a RoughMet editor and an offline DDS exporter |
 
-## Layered Paint Kit 1.70
+## Layered Paint Kit 1.91
 
-[Download the ZIP (129 MiB)](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/paint-kit-1.70/POBIT_F16V_Layered_Paint_Kit_1.70.zip) · [Read the painting guide](Manuals/Layered-Paint-Kit-1.70.txt)
+[**Download the complete paint kit (297 MiB)**](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/paint-kit-1.70/POBIT_F16V_Layered_Paint_Kit_RoughMet_1.91.zip) · [English guide](Manuals/Layered-Paint-Kit-1.91.txt) · [中文说明](Manuals/Layered-Paint-Kit-1.91-ZH.txt)
 
-The templates use the **Shared Resources 1.70** layout. V3.5 includes Shared Resources 1.79. V3.2 includes 1.10. Check your installed version before using the AUX and dorsal spine templates.
+Edit the colour and finish of the AUX housings, dorsal spine and conformal fuel tanks. The 12 factory textures match the V3.5.5 release and update. [Choose the right map for each part](Paint-Kits/).
 
-[![Original and blue paint on the AUX housings, dorsal spine and conformal tanks, with UV outlines below](Paint-Kits/Preview-1.70.jpg)](Paint-Kits/Preview-1.70.jpg)
+[![Factory and matte finishes in Blender with UV guides](Paint-Kits/Preview-1.91.jpg)](Paint-Kits/Preview-1.91.jpg)
 
 [Return to the download page](../README.md)

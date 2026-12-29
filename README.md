@@ -21,6 +21,6 @@ Keep your existing installer folder and backups. Close DCS World, open the insta
 
 ## Resources
 
-[**Manual**](https://jonitane.github.io/F16V-PoBit-Downloads/) · [**Layered Paint Kit**](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/paint-kit-1.70/POBIT_F16V_Layered_Paint_Kit_1.70.zip)
+[**Manual**](https://jonitane.github.io/F16V-PoBit-Downloads/) · [**Layered Paint Kit 1.91**](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/paint-kit-1.70/POBIT_F16V_Layered_Paint_Kit_RoughMet_1.91.zip) · [**Paint kit instructions**](Resources/Paint-Kits/)
 
-The online manual is available in English and Chinese. The layered paint kit is version 1.70.
+The paint kit includes layered colour and RoughMet templates for the AUX housings, dorsal spine and conformal fuel tanks. Both the online manual and the paint kit are available in English and Chinese.

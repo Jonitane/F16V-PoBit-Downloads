@@ -1,0 +1,122 @@
+﻿POBIT F-16V     /     PAINT KIT     /     Resources 1.91
+AUX, dorsal spine and conformal fuel tanks     ·     29 December 2026
+
+CHANGE THE FINISH OF AN EXISTING SKIN
+
+1. Extract the whole archive. Open START HERE.html in a recent desktop version
+   of Edge, Chrome or Firefox. Choose the part using the table below. Left and
+   right are from the pilot's seat facing the nose.
+2. Move the G slider right for a rougher finish or left for a glossier one.
+   Try +25 or −25. Zero keeps the input values. Without an import, the input
+   is the factory texture. The Matte +55 tab is a fixed Blender example.
+   Clicking it leaves your export settings alone. Current map displays the
+   data for each channel or the packed RGB texture.
+3. Export DDS. Keep the displayed name and remove any browser suffix like
+   " (1)". Each part has its own setting. Export before changing parts or map
+   types because switching clears your imported files.
+4. Back up your skin. Copy the downloaded DDS beside the description.lua of
+   your active skin. Paste the displayed rows INSIDE its livery = { ... }
+   table. Each regular AUX map has two rows for near and distant views.
+   Include both. Use only rows with matching local files. Replace an existing
+   ROUGHNESS_METALLIC row for the same material. Keep your diffuse, Normal,
+   aircraft and other rows. The final false selects a local file. Omit .dds
+   in Lua. If you rename a file after export, update the Lua references too.
+
+Regular AUX 1 uses PK_AUX_D_RoughMet.dds and the two entries below.
+
+    {"POBIT_F16V_AUX_DefaultBody", ROUGHNESS_METALLIC, "PK_AUX_D_RoughMet", false},
+    {"POBIT_F16V_F16D_AUX_DefaultBody", ROUGHNESS_METALLIC, "PK_AUX_D_RoughMet", false},
+
+RoughMet_ONLY.txt contains all the available rows. Keep your description.lua
+and merge just the rows you need. The usual destination is
+    %USERPROFILE%\Saved Games\DCS\Liveries\F-16C_50\<your skin>\description.lua
+Use the equivalent directory for your active DCS profile. Leave the mod
+repository, installer and game archives untouched.
+
+CHOOSE THE RIGHT TEXTURES
+
+The table lists diffuse stems. Append _RoughMet for the material map.
+
+    Regular AUX 1     Both    PK_AUX_D
+    Regular AUX 2     Left    PK_AUX_Bare_D          Right   PK_AUX_D
+    Regular AUX 3     Both    PK_AUX_Bare_D
+    Spine body               PK_Spine_D
+    Spine AUX 1       Both    PK_Spine_AUX_D
+    Spine AUX 2       Left    PK_Spine_AUX_Bare_D    Right   PK_Spine_AUX_D
+    CFT               Both    PK_CFT_D
+
+Export both maps for AUX 2. A two-seater without a spine uses the regular
+AUX maps. Keep each Bare map's own details to avoid restoring the ECM
+mounting ring on a smooth side.
+
+EDIT ROUGHMET
+
+    R    Ambient occlusion. White means less occlusion.
+    G    Roughness. White is rougher, black is glossier.
+    B    Metalness. White is metallic. Intact paint is usually non-metallic.
+    A    Factory data. Restored from the correct RoughMet at every mip.
+
+For local changes to roughness, edit the grayscale _G_Roughness.png under
+Channels\<part>\. Keep its name and dimensions. Save an opaque, 8-bit,
+non-interlaced grayscale PNG. Import the file and set the slider to zero.
+You can also select 1–3 channel PNGs for the same map in one operation.
+A new import replaces the previous selection. Missing channels use the factory
+values. To use your own complete material map, import a matching 8-bit RGB PSD
+or opaque non-interlaced RGB PNG. Preserve raw values without profile conversion.
+Keep G in roughness convention.
+
+The slider alone or a G-only import retains factory R, B and alpha through the
+whole mip chain. All RoughMet edits use Paint mask.png. White allows changes.
+Black keeps the factory finish. If you already painted custom AO or metalness,
+import those channels too. This tool does not load previously exported DDS files.
+
+LAYERED PSD AND NEW SKINS
+
+Each part has a diffuse PSD and a RoughMet PSD in PSD\. For colour, work in
+02 PAINT HERE. Adjust weathering, panel lines and rivets separately in 03.
+For RoughMet, select the pixels of EDIT RGB in group 02 and choose just Green
+in the Channels panel to change roughness. Keep the group mask intact.
+Restore the RGB composite view and hide UV GUIDES before saving. Keep DCS
+Alpha separate. Save an 8-bit RGB PSD with Maximize Compatibility or an opaque
+RGB PNG with the same stem. Preserve dimensions and orientation. For manual
+exports, Alpha\ has a separate factory alpha for each texture. Diffuse and
+RoughMet alpha are different.
+
+For a new skin, copy the entire POBIT Custom RM folder from Livery into the
+active F-16C_50 livery directory. Its description.lua binds six colour maps
+and six RoughMet maps. The starter DDS all have factory values. Replace the
+matching files with your exported DDS. Give the folder and Lua name a unique
+name. This starter covers the add-on parts. Normal maps and the underlying
+aircraft keep their default settings.
+
+WRAPS AND PROTECTION
+
+UV\<part>\ contains full-size guides, masks and seam references. Cyan marks UV
+edges. Orange arrows point forward. The main AUX wrap runs left, top, right.
+AUX 2 splits near x = 1086. Both lower fairings point left, right ECM first.
+Keep broad colours consistent across the small distant shells at bottom right.
+Both spine sections point left. Duplicate the upper artwork, move it 3662 px
+left and 1704 px down and match the S labels. The four CFT strips run left
+outer, left upper, right upper and right outer. Pair L and R labels on adjacent
+strips. Seam coordinates.csv gives exact pixel pairs from the top left.
+
+The chute pack, rear lens, refuelling fittings and CFT liners and seals keep
+their factory materials. The root skin still uses the aircraft tail texture.
+Normal-map relief such as the hinge remains visible. Geometry and UVs stay fixed.
+
+EXPORT AND CHECK
+
+All four tail housings use 4096 × 2048 BC7_UNORM. The spine body uses
+4096 × 4096 RGBA8_UNORM. Each has 13 mips. CFT uses 2048 × 2048 BC7_UNORM with
+12 mips. The offline tool writes uncompressed R8G8B8A8_UNORM with all mips.
+Expect about 42.7, 85.3 and 21.3 MiB respectively. For manual compression, use
+the corresponding UNORM format, dimensions, separate alpha and full mip chain.
+
+Restart DCS and select your skin and equipment. Look at the highlight on both
+sides in angled sunlight and check the distant views. The 12 factory textures
+in Resources 1.91 match 3.5.5 full release 1.86 and update 1.88. Files, material
+names and offline exports were checked. The references are Blender 5.3.1
+renders. In-game RoughMet overrides still need confirmation in DCS.
+
+If you see no change, retain the actual DDS, corresponding Lua rows, version,
+AUX option, spine setting and a screenshot of the side being viewed for review.
