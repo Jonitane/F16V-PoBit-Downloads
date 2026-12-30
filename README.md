@@ -1,8 +1,8 @@
 # F16V-PoBit Downloads
 
-[**Download V3.5.5**](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5.5/POBIT_F16V-V3.5.5.zip) · [**Join our Discord**](https://discord.gg/5jDRfFjQGz)
+[**Download V3.5.6**](https://github.com/Jonitane/F16V-PoBit-Downloads/releases/download/v3.5.6/POBIT_F16V-V3.5.6.zip) · [**Join our Discord**](https://discord.gg/5jDRfFjQGz)
 
-**V3.5.5 Release** includes installer 1.0.27 and all 39 components, including the optional Digital Altimeter and the two-seat F-16D.
+**V3.5.6 Release** includes installer 1.0.28 and all 42 components, including the optional Digital Altimeter and the two-seat F-16D.
 
 ## First installation
 
@@ -15,9 +15,9 @@
 
 Keep your existing installer folder and backups. Close DCS World, open the installer and select **Release** if prompted.
 
-1. Check for updates. If the installer offers an upgrade to **1.0.27**, install it first and let the installer restart.
-2. Check for [component updates](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.5.5) and choose **Download and install** if updates are available.
-3. Confirm that the installer shows **V3.5.5 Release**.
+1. Check for updates. If the installer offers an upgrade to **1.0.28**, install it first and let the installer restart.
+2. Check for [component updates](https://github.com/Jonitane/F16V-Pobit/releases/tag/v3.5.6) and choose **Download and install** if updates are available.
+3. Confirm that the installer shows **V3.5.6 Release**.
 
 ## Resources
 
